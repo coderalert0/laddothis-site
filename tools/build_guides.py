@@ -453,7 +453,7 @@ def llms_txt(data, guides):
     lines = [
         "# LaddoThis",
         "",
-        "> iPhone app for planning South Asian weddings (App Store name: \"LaddoThis: Indian Weddings\"). "
+        "> iPhone app for planning South Asian weddings (on the App Store as LaddoThis). "
         "Ready-made, ceremony-by-ceremony checklists for 28 communities, with budget, vendor and gift tracking and e-card invitations.",
         "",
         f"- App Store: {APP_URL}",
@@ -465,8 +465,9 @@ def llms_txt(data, guides):
         f"- Communities: {', '.join(COMMUNITIES[r][0] for r in COMMUNITIES)}.",
         f"- {sum(len(v) for v in data.values())} ceremonies in all, each a ready-made checklist with tasks for the bride's side and the groom's side, things to buy, and reminders for when to start.",
         "- Also: budget tracker with community-typical categories, vendor contacts, gift tracker, photo inspiration board, wedding-day countdown and timeline.",
-        "- E-card invitations for Save the Date, Jaggo, Sangeet, Mehndi, Anand Karaj, Nikah, Walima, Maticoor, the wedding ceremony and the reception, matched to the community.",
-        "- Pricing: free download; one-time purchase unlocks everything; Apple Family Sharing covers up to 5 family members. No subscriptions, no ads; data stays on the device.",
+        "- E-card invitations for Save the Date, Jaggo, Sangeet, Mehndi, Anand Karaj, Nikah, Walima, Maticoor, the wedding ceremony and the reception, matched to the community (e-cards are available for 11 of the 28 communities).",
+        "- Cards can be shared as an image, or with Share Link as a private web page (noindex) with a \"Make your own card\" button; the sender can delete it in Settings, and it is deleted automatically 30 days after the event.",
+        "- Pricing: free download; one-time purchase unlocks everything; Apple Family Sharing covers up to 5 family members. No subscriptions, no ads; planning data stays on the device (only cards shared as links go to our server).",
         "",
         "## Ceremony guides",
     ]

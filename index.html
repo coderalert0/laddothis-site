@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
 <link rel="stylesheet" href="/laddothis-site/assets/site.css?v=03d3b990">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "LaddoThis: Indian Weddings", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "url": "https://apps.apple.com/app/id6759238184", "description": "Ceremony-by-ceremony wedding checklists for 28 South Asian communities, with budget, vendor and gift tracking and e-card invitations.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "LaddoThis", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "url": "https://apps.apple.com/app/id6759238184", "description": "Ceremony-by-ceremony wedding checklists for 28 South Asian communities, with budget, vendor and gift tracking and e-card invitations.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script>
     function e(id) {
         var u = 'laddothis', d = 'gmail.com';
@@ -90,7 +90,7 @@
       <div><b>Ceremony checklists</b><p>Tasks for the bride&rsquo;s side and the groom&rsquo;s side, with reminders for when to start.</p></div>
       <div><b>Timeline and countdown</b><p>Every event from the engagement to the reception, in order.</p></div>
       <div><b>Budget tracker</b><p>Categories typical for your community, so nothing gets missed.</p></div>
-      <div><b>E-card invitations</b><p>Save the Date, Jaggo, Sangeet, Mehndi, Nikah, Walima and more, matched to your community.</p></div>
+      <div><b>E-card invitations</b><p>Save the Date, Jaggo, Sangeet, Mehndi, Nikah, Walima and more, matched to your community. Send a card as an image, or as a link that opens it as a web page on any phone.</p></div>
       <div><b>Vendors and gifts</b><p>Keep vendor contacts in one place and track every gift received.</p></div>
       <div><b>Family Sharing</b><p>One purchase covers up to five family members through Apple Family Sharing.</p></div>
     </div>
@@ -122,7 +122,15 @@
     </div>
     <div>
       <h3>Where is my data stored?</h3>
-      <p>All your data is stored locally on your device. Nothing is sent to our servers. If you have iCloud enabled, your data may be backed up through Apple's iCloud service.</p>
+      <p>Your plans are stored locally on your device. The only thing that goes to our server is an e-card you choose to share as a link (see below). If you have iCloud enabled, your data may be backed up through Apple's iCloud service.</p>
+    </div>
+    <div>
+      <h3>What does "Share Link" do?</h3>
+      <p>In any e-card, Share Link puts that card on a web page with its own private link, so family can open it on any phone, even without the app. The page shows your card and a "Make your own card" button. Search engines are told not to list these pages. Share E-Card still sends the card as an image, and nothing is uploaded.</p>
+    </div>
+    <div>
+      <h3>How do I delete a card link?</h3>
+      <p>Open Settings (gear icon) &rsaquo; Card Links and tap Delete. The card is removed from our server straight away. Card links are also deleted automatically 30 days after the event on the card.</p>
     </div>
     <div>
       <h3>How do I restore my purchase?</h3>
@@ -142,7 +150,7 @@
 <section id="privacy" class="wrap narrow">
   <div class="card policy">
     <h2>Privacy Policy</h2>
-    <p class="last-updated">Last updated: March 6, 2026</p>
+    <p class="last-updated">Last updated: December 18, 2026</p>
 
     <p>LaddoThis ("we", "our", or "the app") is a wedding planning app for South Asian weddings. We take your privacy seriously. This policy explains what data the app collects, how it is used, and your rights.</p>
 
@@ -152,16 +160,28 @@
         <li><strong>Wedding details</strong> — couple names, wedding date, ceremony dates, and cultural community selection</li>
         <li><strong>Planning data</strong> — budgets, checklists, vendor contacts, gift records, music preferences, and notes</li>
         <li><strong>Photos</strong> — images you capture or select for your inspiration board</li>
+        <li><strong>Shared card links</strong> — only if you tap Share Link on an e-card: the card image (with the names, date, venue and anything else you typed on it) and a title line with the couple's names and the event</li>
     </ul>
 
     <h3>2. How Your Data Is Stored</h3>
-    <p>All your data is stored <strong>locally on your device</strong>. We do not have servers that store your personal information. Specifically:</p>
+    <p>Your data is stored <strong>locally on your device</strong>. The one exception is an e-card you choose to share as a link, described in "Card links" below. Specifically:</p>
     <ul>
         <li>Wedding details, budgets, checklists, vendors, gifts, and songs are saved in your device's local storage (UserDefaults).</li>
         <li>Inspiration photos are saved as files in your device's app directory.</li>
         <li>You may optionally back up your data to <strong>iCloud</strong> using Apple's iCloud key-value storage. This is controlled entirely by you. Photos are not included in iCloud backups.</li>
     </ul>
     <p>If you delete the app, all locally stored data is permanently removed.</p>
+
+    <h3>Card links</h3>
+    <p>When you tap <strong>Share Link</strong> on an e-card (and agree the first time), the app uploads that card to our own server, hosted by Hetzner in the United States, and gives you a link to a web page that shows it. Sharing a card as an image uploads nothing.</p>
+    <ul>
+        <li><strong>What is stored:</strong> the card image, a title line (the couple's names and the event), the event date, when the link ends, and a fingerprint of a secret key that only your device holds, so only your device can change or delete the card.</li>
+        <li><strong>Who can see it:</strong> anyone you send the link to, or who is given it. Links are long and random, and every card page tells search engines not to index it.</li>
+        <li><strong>How long:</strong> until 30 days after the event date on the card (at least 30 days and at most 18 months after you last shared it). Then the image and title are deleted automatically.</li>
+        <li><strong>Deleting it sooner:</strong> in the app, Settings &rsaquo; Card Links &rsaquo; Delete removes the card from our server immediately. You can also email us.</li>
+        <li><strong>What we do not collect:</strong> card pages set no cookies and run no analytics or ad scripts. Our server does not store IP addresses, device identifiers or browser details. It only counts, per card, how many times the page was opened and how many times "Make your own card" was tapped.</li>
+        <li><strong>Reporting a card:</strong> every card page has a "Report this card" link. We remove cards that break the law or Apple's rules.</li>
+    </ul>
 
     <h3>3. Location Data</h3>
     <p>The app requests your location (with your permission) for two purposes:</p>
@@ -201,6 +221,7 @@
         <li>Search queries to Apple MapKit for vendor searches</li>
         <li>Purchase transactions processed by Apple</li>
         <li>Anonymous usage analytics to TelemetryDeck</li>
+        <li>E-cards you choose to share as a link, to our own server (see "Card links")</li>
         <li>App install and conversion events to Meta and TikTok for advertising measurement (subject to your tracking permission)</li>
     </ul>
 
@@ -214,10 +235,10 @@
     <p>LaddoThis is not directed at children under 13. We do not knowingly collect personal information from children.</p>
 
     <h3>11. Your Rights</h3>
-    <p>Since all data is stored locally on your device, you have full control:</p>
+    <p>Since your data is stored locally on your device, you have full control:</p>
     <ul>
-        <li><strong>Access</strong> — all your data is visible within the app</li>
-        <li><strong>Delete</strong> — uninstalling the app removes all data</li>
+        <li><strong>Access</strong> — all your data is visible within the app, including your card links (Settings &rsaquo; Card Links)</li>
+        <li><strong>Delete</strong> — uninstalling the app removes all data on your device; delete card links in Settings &rsaquo; Card Links before uninstalling, or email us with the link and we will delete it</li>
         <li><strong>Portability</strong> — you can export your data as a PDF or back it up via iCloud</li>
     </ul>
 
